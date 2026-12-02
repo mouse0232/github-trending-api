@@ -3,7 +3,7 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Tue, 01 Dec 2026 17:10:45 GMT</pubDate>
+    <pubDate>Wed, 02 Dec 2026 04:02:24 GMT</pubDate>
     <item>
       <title>elementalsouls/Claude-BugHunter</title>
       <link>https://github.com/elementalsouls/Claude-BugHunter</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/elementalsouls/Claude-BugHunter</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>31,277</stars>
-      <forks>3,175</forks>
-      <addStars>1,590</addStars>
+      <stars>31,940</stars>
+      <forks>3,225</forks>
+      <addStars>1,587</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/obra/superpowers</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>331,503</stars>
-      <forks>29,567</forks>
-      <addStars>1,020</addStars>
+      <stars>330,702</stars>
+      <forks>29,606</forks>
+      <addStars>1,022</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/45416?s=40&amp;v=4</avatar>
@@ -82,9 +82,9 @@
       <guid>https://github.com/HKUDS/CLI-Anything</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>69,286</stars>
-      <forks>6,497</forks>
-      <addStars>617</addStars>
+      <stars>69,518</stars>
+      <forks>6,533</forks>
+      <addStars>618</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/43330997?s=40&amp;v=4</avatar>
@@ -120,9 +120,9 @@
       <guid>https://github.com/jingyaogong/minimind</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>74,187</stars>
-      <forks>9,840</forks>
-      <addStars>696</addStars>
+      <stars>74,384</stars>
+      <forks>9,870</forks>
+      <addStars>699</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/62287848?s=40&amp;v=4</avatar>
@@ -158,9 +158,9 @@
       <guid>https://github.com/cursor/plugins</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>20,791</stars>
-      <forks>2,462</forks>
-      <addStars>231</addStars>
+      <stars>20,887</stars>
+      <forks>2,484</forks>
+      <addStars>228</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
@@ -196,8 +196,8 @@
       <guid>https://github.com/firecrawl/firecrawl</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>214,292</stars>
-      <forks>11,409</forks>
+      <stars>214,653</stars>
+      <forks>11,442</forks>
       <addStars>814</addStars>
       <contributors>
         <contributor>
@@ -234,8 +234,8 @@
       <guid>https://github.com/nginx/nginx</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>34,112</stars>
-      <forks>8,675</forks>
+      <stars>34,168</stars>
+      <forks>8,691</forks>
       <addStars>145</addStars>
       <contributors>
         <contributor>
@@ -272,9 +272,9 @@
       <guid>https://github.com/openvinotoolkit/openvino</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,425</stars>
-      <forks>4,010</forks>
-      <addStars>165</addStars>
+      <stars>13,491</stars>
+      <forks>4,027</forks>
+      <addStars>164</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2566854?s=40&amp;v=4</avatar>
@@ -301,13 +301,13 @@
     <item>
       <title>cathrynlavery/diagram-design</title>
       <link>https://github.com/cathrynlavery/diagram-design</link>
-      <description>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.</description>
+      <description>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.</description>
       <guid>https://github.com/cathrynlavery/diagram-design</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>76,984</stars>
-      <forks>5,365</forks>
-      <addStars>893</addStars>
+      <stars>77,274</stars>
+      <forks>5,393</forks>
+      <addStars>897</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/50469282?s=40&amp;v=4</avatar>
@@ -338,9 +338,9 @@
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>78,750</stars>
-      <forks>7,123</forks>
-      <addStars>754</addStars>
+      <stars>79,043</stars>
+      <forks>7,150</forks>
+      <addStars>757</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4</avatar>
@@ -371,9 +371,9 @@
       <guid>https://github.com/google-labs-code/stitch-skills</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>15,174</stars>
-      <forks>1,817</forks>
-      <addStars>468</addStars>
+      <stars>15,330</stars>
+      <forks>1,844</forks>
+      <addStars>465</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/43076783?s=40&amp;v=4</avatar>
@@ -409,9 +409,9 @@
       <guid>https://github.com/mjmirza/app-store-compliance</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>10,087</stars>
-      <forks>848</forks>
-      <addStars>569</addStars>
+      <stars>10,254</stars>
+      <forks>864</forks>
+      <addStars>571</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/34001140?s=40&amp;v=4</avatar>
@@ -442,9 +442,9 @@
       <guid>https://github.com/Tracer-Cloud/opensre</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>17,235</stars>
-      <forks>2,366</forks>
-      <addStars>316</addStars>
+      <stars>17,360</stars>
+      <forks>2,380</forks>
+      <addStars>314</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/33206282?s=40&amp;v=4</avatar>
@@ -480,9 +480,9 @@
       <guid>https://github.com/toeverything/AFFiNE</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>81,175</stars>
-      <forks>6,096</forks>
-      <addStars>489</addStars>
+      <stars>81,359</stars>
+      <forks>6,111</forks>
+      <addStars>485</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/25152247?s=40&amp;v=4</avatar>
@@ -513,9 +513,9 @@
       <guid>https://github.com/XiaoYouChR/Ghost-Downloader-3</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>22,563</stars>
-      <forks>1,579</forks>
-      <addStars>826</addStars>
+      <stars>22,855</stars>
+      <forks>1,611</forks>
+      <addStars>821</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/87308195?s=40&amp;v=4</avatar>
@@ -546,9 +546,9 @@
       <guid>https://github.com/zhouxiaoka/autoclip</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>20,057</stars>
-      <forks>2,859</forks>
-      <addStars>796</addStars>
+      <stars>20,332</stars>
+      <forks>2,887</forks>
+      <addStars>799</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/78066887?s=40&amp;v=4</avatar>
@@ -571,9 +571,9 @@
           <url>https://github.com/codex</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/91076160?s=40&amp;v=4</avatar>
-          <name>YxYL6125</name>
-          <url>https://github.com/YxYL6125</url>
+          <avatar>https://avatars.githubusercontent.com/u/100739943?s=40&amp;v=4</avatar>
+          <name>HEOJUNFO</name>
+          <url>https://github.com/HEOJUNFO</url>
         </contributor>
       </contributors>
     </item>
