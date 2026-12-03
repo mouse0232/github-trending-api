@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 03 Dec 2026 08:44:20 GMT",
+  "pubDate": "Thu, 03 Dec 2026 15:23:39 GMT",
   "items": [
     {
       "title": "elementalsouls/Claude-BugHunter",
@@ -10,9 +10,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "33,627",
-      "forks": "3,328",
-      "addStars": "1,595",
+      "stars": "34,039",
+      "forks": "3,346",
+      "addStars": "1,418",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "331,745",
-      "forks": "29,681",
-      "addStars": "973",
+      "stars": "332,004",
+      "forks": "29,705",
+      "addStars": "906",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/45416?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "70,197",
-      "forks": "6,587",
-      "addStars": "577",
+      "stars": "70,340",
+      "forks": "6,600",
+      "addStars": "588",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/43330997?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "75,051",
-      "forks": "9,942",
-      "addStars": "557",
+      "stars": "75,189",
+      "forks": "9,962",
+      "addStars": "512",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/62287848?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "21,215",
-      "forks": "2,514",
-      "addStars": "232",
+      "stars": "21,290",
+      "forks": "2,525",
+      "addStars": "287",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "215,743",
-      "forks": "11,502",
-      "addStars": "839",
+      "stars": "215,992",
+      "forks": "11,517",
+      "addStars": "969",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20311743?s=40&v=4",
@@ -227,9 +227,9 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "34,286",
-      "forks": "8,691",
-      "addStars": "132",
+      "stars": "34,322",
+      "forks": "8,692",
+      "addStars": "119",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/201187?s=40&v=4",
@@ -264,9 +264,9 @@
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,654",
-      "forks": "4,040",
-      "addStars": "157",
+      "stars": "13,694",
+      "forks": "4,047",
+      "addStars": "128",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2566854?s=40&v=4",
@@ -296,9 +296,9 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "78,167",
-      "forks": "5,438",
-      "addStars": "809",
+      "stars": "78,376",
+      "forks": "5,451",
+      "addStars": "761",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/50469282?s=40&v=4",
@@ -328,9 +328,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "79,833",
-      "forks": "7,326",
-      "addStars": "693",
+      "stars": "80,030",
+      "forks": "7,365",
+      "addStars": "687",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
@@ -360,9 +360,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,890",
-      "forks": "1,836",
-      "addStars": "400",
+      "stars": "16,003",
+      "forks": "1,843",
+      "addStars": "493",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
@@ -397,9 +397,9 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "10,726",
-      "forks": "880",
-      "addStars": "396",
+      "stars": "10,844",
+      "forks": "884",
+      "addStars": "399",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/34001140?s=40&v=4",
@@ -429,9 +429,9 @@
       "description": "The open-source agent for CI/CD reliability.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "17,761",
-      "forks": "2,401",
-      "addStars": "302",
+      "stars": "17,893",
+      "forks": "2,410",
+      "addStars": "366",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/33206282?s=40&v=4",
@@ -466,9 +466,9 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "81,889",
-      "forks": "6,136",
-      "addStars": "463",
+      "stars": "82,003",
+      "forks": "6,149",
+      "addStars": "448",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25152247?s=40&v=4",
@@ -498,9 +498,9 @@
       "description": "The only downloader you need. 下载器的集大成者。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,869",
-      "forks": "1,680",
-      "addStars": "771",
+      "stars": "24,080",
+      "forks": "1,698",
+      "addStars": "834",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87308195?s=40&v=4",
@@ -530,9 +530,9 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,246",
-      "forks": "2,957",
-      "addStars": "790",
+      "stars": "21,420",
+      "forks": "2,976",
+      "addStars": "702",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/78066887?s=40&v=4",
