@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 05 Dec 2026 16:07:52 GMT",
+  "pubDate": "Sat, 05 Dec 2026 21:00:23 GMT",
   "items": [
     {
       "title": "Infisical/infisical",
@@ -10,8 +10,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "31,741",
-      "forks": "2,664",
+      "stars": "31,866",
+      "forks": "2,706",
       "addStars": "513",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,368",
-      "forks": "2,309",
+      "stars": "24,428",
+      "forks": "2,346",
       "addStars": "75",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "81,047",
-      "forks": "7,620",
+      "stars": "81,142",
+      "forks": "7,664",
       "addStars": "175",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "340,174",
-      "forks": "28,827",
+      "stars": "340,387",
+      "forks": "28,873",
       "addStars": "1,117",
       "contributors": [
         {
@@ -138,8 +138,8 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "91,220",
-      "forks": "39,603",
+      "stars": "91,271",
+      "forks": "39,652",
       "addStars": "309",
       "contributors": [
         {
@@ -175,8 +175,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,675",
-      "forks": "5,940",
+      "stars": "51,884",
+      "forks": "5,999",
       "addStars": "787",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "137,487",
-      "forks": "26,601",
+      "stars": "137,577",
+      "forks": "26,654",
       "addStars": "169",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "21,824",
-      "forks": "2,705",
+      "stars": "21,872",
+      "forks": "2,745",
       "addStars": "276",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,876",
-      "forks": "1,279",
+      "stars": "18,083",
+      "forks": "1,326",
       "addStars": "969",
       "contributors": [
         {
@@ -323,8 +323,8 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "77,009",
-      "forks": "11,997",
+      "stars": "77,158",
+      "forks": "12,071",
       "addStars": "388",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "A guide on how to use the Figma MCP server",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,327",
-      "forks": "248",
+      "stars": "2,364",
+      "forks": "290",
       "addStars": "36",
       "contributors": [
         {
@@ -392,8 +392,8 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "60,865",
-      "forks": "4,978",
+      "stars": "60,936",
+      "forks": "5,028",
       "addStars": "346",
       "contributors": [
         {
@@ -424,9 +424,9 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
       "languageColor": "",
-      "stars": "134,307",
-      "forks": "14,729",
-      "addStars": "687",
+      "stars": "134,621",
+      "forks": "14,809",
+      "addStars": "1,682",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
@@ -461,8 +461,8 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,152",
-      "forks": "7,284",
+      "stars": "3,221",
+      "forks": "7,343",
       "addStars": "156",
       "contributors": [
         {
