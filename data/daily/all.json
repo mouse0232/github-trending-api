@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 16:10:52 GMT",
+  "pubDate": "Sun, 06 Dec 2026 20:59:39 GMT",
   "items": [
     {
       "title": "Niko1221/Strata",
@@ -10,8 +10,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "53,138",
-      "forks": "6,110",
+      "stars": "53,563",
+      "forks": "6,177",
       "addStars": "1,171",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "91,530",
-      "forks": "39,681",
+      "stars": "91,628",
+      "forks": "39,710",
       "addStars": "276",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,185",
-      "forks": "3,072",
+      "stars": "21,295",
+      "forks": "3,117",
       "addStars": "498",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,657",
-      "forks": "2,374",
+      "stars": "24,713",
+      "forks": "2,420",
       "addStars": "307",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "32,385",
-      "forks": "2,750",
+      "stars": "32,503",
+      "forks": "2,780",
       "addStars": "702",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "61,231",
-      "forks": "5,061",
+      "stars": "61,298",
+      "forks": "5,090",
       "addStars": "405",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "124,091",
-      "forks": "13,911",
+      "stars": "124,375",
+      "forks": "13,966",
       "addStars": "736",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,875",
-      "forks": "581",
+      "stars": "7,135",
+      "forks": "626",
       "addStars": "2,810",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "81,524",
-      "forks": "7,693",
+      "stars": "81,611",
+      "forks": "7,723",
       "addStars": "476",
       "contributors": [
         {
@@ -318,8 +318,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "18,926",
-      "forks": "1,372",
+      "stars": "19,140",
+      "forks": "1,410",
       "addStars": "1,055",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,468",
-      "forks": "7,403",
+      "stars": "3,542",
+      "forks": "7,448",
       "addStars": "357",
       "contributors": [
         {
@@ -387,8 +387,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,566",
-      "forks": "1,515",
+      "stars": "7,699",
+      "forks": "1,554",
       "addStars": "73",
       "contributors": [
         {
