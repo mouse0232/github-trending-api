@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 00:12:45 GMT",
+  "pubDate": "Sat, 12 Dec 2026 06:14:28 GMT",
   "items": [
     {
       "title": "mksglu/context-mode",
@@ -10,8 +10,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "36,788",
-      "forks": "2,491",
+      "stars": "37,066",
+      "forks": "2,503",
       "addStars": "468",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "85,193",
-      "forks": "5,877",
+      "stars": "85,502",
+      "forks": "5,910",
       "addStars": "462",
       "contributors": [
         {
@@ -69,8 +69,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,025",
-      "forks": "2,220",
+      "stars": "23,261",
+      "forks": "2,247",
       "addStars": "1,556",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "92,920",
-      "forks": "14,596",
+      "stars": "93,083",
+      "forks": "14,623",
       "addStars": "675",
       "contributors": [
         {
@@ -138,8 +138,8 @@
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,453",
-      "forks": "2,477",
+      "stars": "23,547",
+      "forks": "2,493",
       "addStars": "178",
       "contributors": [
         {
@@ -175,8 +175,8 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "70,799",
-      "forks": "8,711",
+      "stars": "70,980",
+      "forks": "8,764",
       "addStars": "1,279",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,508",
-      "forks": "546",
+      "stars": "1,549",
+      "forks": "575",
       "addStars": "213",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,326",
-      "forks": "495",
+      "stars": "3,399",
+      "forks": "515",
       "addStars": "413",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,042",
-      "forks": "1,749",
+      "stars": "10,085",
+      "forks": "1,770",
       "addStars": "24",
       "contributors": [
         {
@@ -308,8 +308,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "209,380",
-      "forks": "12,211",
+      "stars": "209,630",
+      "forks": "12,249",
       "addStars": "643",
       "contributors": [
         {
@@ -345,8 +345,8 @@
       "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,020",
-      "forks": "305",
+      "stars": "6,078",
+      "forks": "309",
       "addStars": "33",
       "contributors": [
         {
@@ -377,8 +377,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,094",
-      "forks": "615",
+      "stars": "2,120",
+      "forks": "632",
       "addStars": "17",
       "contributors": [
         {
@@ -409,8 +409,8 @@
       "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "language": "CSS",
       "languageColor": "#663399",
-      "stars": "12,107",
-      "forks": "1,136",
+      "stars": "12,290",
+      "forks": "1,169",
       "addStars": "1,312",
       "contributors": [
         {
@@ -426,8 +426,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,391",
-      "forks": "255",
+      "stars": "5,541",
+      "forks": "286",
       "addStars": "1,080",
       "contributors": [
         {
@@ -463,8 +463,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "17,466",
-      "forks": "1,186",
+      "stars": "17,582",
+      "forks": "1,213",
       "addStars": "530",
       "contributors": [
         {
