@@ -3,7 +3,7 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Sun, 13 Dec 2026 14:16:38 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 22:38:53 GMT</pubDate>
     <item>
       <title>mksglu/context-mode</title>
       <link>https://github.com/mksglu/context-mode</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/mksglu/context-mode</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>38,523</stars>
-      <forks>2,751</forks>
+      <stars>38,966</stars>
+      <forks>2,776</forks>
       <addStars>1,067</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/DietrichGebert/ponytail</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>211,376</stars>
-      <forks>12,646</forks>
+      <stars>211,851</stars>
+      <forks>12,752</forks>
       <addStars>1,323</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/cloudflare/security-audit-skill</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>86,708</stars>
-      <forks>6,283</forks>
+      <stars>86,977</stars>
+      <forks>6,354</forks>
       <addStars>835</addStars>
       <contributors>
         <contributor>
@@ -110,8 +110,8 @@
       <guid>https://github.com/twobirdsfly/Hentai-Park</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>10,968</stars>
-      <forks>1,375</forks>
+      <stars>11,530</stars>
+      <forks>1,473</forks>
       <addStars>1,651</addStars>
       <contributors>
         <contributor>
@@ -148,8 +148,8 @@
       <guid>https://github.com/koala73/worldmonitor</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>93,868</stars>
-      <forks>14,850</forks>
+      <stars>94,107</stars>
+      <forks>14,924</forks>
       <addStars>606</addStars>
       <contributors>
         <contributor>
@@ -181,8 +181,8 @@
       <guid>https://github.com/KeygraphHQ/shannon</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>53,157</stars>
-      <forks>6,322</forks>
+      <stars>53,355</stars>
+      <forks>6,404</forks>
       <addStars>78</addStars>
       <contributors>
         <contributor>
@@ -219,8 +219,8 @@
       <guid>https://github.com/AlexsJones/llmfit</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>40,029</stars>
-      <forks>2,668</forks>
+      <stars>40,156</stars>
+      <forks>2,734</forks>
       <addStars>193</addStars>
       <contributors>
         <contributor>
@@ -247,8 +247,8 @@
       <guid>https://github.com/NousResearch/hermes-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>271,427</stars>
-      <forks>62,285</forks>
+      <stars>271,627</stars>
+      <forks>62,399</forks>
       <addStars>579</addStars>
       <contributors>
         <contributor>
@@ -285,8 +285,8 @@
       <guid>https://github.com/shiyu-coder/Kronos</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>48,916</stars>
-      <forks>8,116</forks>
+      <stars>49,044</stars>
+      <forks>8,170</forks>
       <addStars>65</addStars>
       <contributors>
         <contributor>
@@ -323,8 +323,8 @@
       <guid>https://github.com/MervinPraison/PraisonAI</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,176</stars>
-      <forks>1,808</forks>
+      <stars>10,269</stars>
+      <forks>1,873</forks>
       <addStars>27</addStars>
       <contributors>
         <contributor>
@@ -346,8 +346,8 @@
       <guid>https://github.com/antoniaci/blackbird</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,609</stars>
-      <forks>1,584</forks>
+      <stars>10,813</stars>
+      <forks>1,647</forks>
       <addStars>61</addStars>
       <contributors>
         <contributor>
@@ -384,9 +384,9 @@
       <guid>https://github.com/abhinavxd/libredesk</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,891</stars>
-      <forks>454</forks>
-      <addStars>169</addStars>
+      <stars>4,141</stars>
+      <forks>515</forks>
+      <addStars>247</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/48166553?s=40&amp;v=4</avatar>
