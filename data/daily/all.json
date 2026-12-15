@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 03:15:15 GMT",
+  "pubDate": "Tue, 15 Dec 2026 10:24:36 GMT",
   "items": [
     {
       "title": "heygen-com/hyperframes",
@@ -10,8 +10,8 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "104,589",
-      "forks": "9,946",
+      "stars": "105,568",
+      "forks": "10,010",
       "addStars": "1,514",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "40,423",
-      "forks": "2,675",
+      "stars": "40,754",
+      "forks": "2,694",
       "addStars": "1,527",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,038",
-      "forks": "701",
+      "stars": "5,241",
+      "forks": "713",
       "addStars": "768",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,039",
-      "forks": "2,519",
+      "stars": "13,386",
+      "forks": "2,528",
       "addStars": "85",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Skills Catalog for Codex",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "29,926",
-      "forks": "2,233",
+      "stars": "30,099",
+      "forks": "2,242",
       "addStars": "95",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "80,090",
+      "stars": "80,303",
       "forks": "12,464",
       "addStars": "496",
       "contributors": [
@@ -217,8 +217,8 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,379",
-      "forks": "1,799",
+      "stars": "16,341",
+      "forks": "1,913",
       "addStars": "3,377",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "40,816",
-      "forks": "2,937",
+      "stars": "40,996",
+      "forks": "2,950",
       "addStars": "547",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "54,132",
-      "forks": "6,635",
+      "stars": "54,344",
+      "forks": "6,650",
       "addStars": "673",
       "contributors": [
         {
@@ -318,8 +318,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "272,373",
-      "forks": "62,455",
+      "stars": "272,536",
+      "forks": "62,489",
       "addStars": "671",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "qBittorrent BitTorrent client",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "42,647",
-      "forks": "5,163",
+      "stars": "42,729",
+      "forks": "5,167",
       "addStars": "45",
       "contributors": [
         {
@@ -392,8 +392,8 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "78,178",
-      "forks": "13,257",
+      "stars": "78,306",
+      "forks": "13,261",
       "addStars": "61",
       "contributors": [
         {
@@ -429,8 +429,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "157,899",
-      "forks": "14,518",
+      "stars": "158,103",
+      "forks": "14,530",
       "addStars": "174",
       "contributors": [
         {
