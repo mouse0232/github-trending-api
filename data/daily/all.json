@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 17:32:54 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:03:55 GMT",
   "items": [
     {
       "title": "google/GNM",
@@ -10,8 +10,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,846",
-      "forks": "360",
+      "stars": "4,080",
+      "forks": "379",
       "addStars": "1,241",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "685",
-      "forks": "302",
+      "stars": "757",
+      "forks": "311",
       "addStars": "326",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,437",
-      "forks": "425",
+      "stars": "6,720",
+      "forks": "449",
       "addStars": "1,368",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "23,220",
-      "forks": "2,058",
+      "stars": "23,297",
+      "forks": "2,062",
       "addStars": "91",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,948",
-      "forks": "2,713",
+      "stars": "23,016",
+      "forks": "2,725",
       "addStars": "180",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,991",
-      "forks": "2,457",
+      "stars": "25,030",
+      "forks": "2,458",
       "addStars": "202",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "52,592",
-      "forks": "7,636",
+      "stars": "52,710",
+      "forks": "7,644",
       "addStars": "613",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,716",
-      "forks": "3,062",
+      "stars": "30,838",
+      "forks": "3,072",
       "addStars": "357",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,823",
-      "forks": "1,836",
+      "stars": "12,908",
+      "forks": "1,838",
       "addStars": "191",
       "contributors": [
         {
@@ -328,8 +328,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,505",
-      "forks": "920",
+      "stars": "11,685",
+      "forks": "931",
       "addStars": "532",
       "contributors": [
         {
@@ -360,8 +360,8 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "122,779",
-      "forks": "7,975",
+      "stars": "122,904",
+      "forks": "7,977",
       "addStars": "684",
       "contributors": [
         {
@@ -392,8 +392,8 @@
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "2,643",
-      "forks": "504",
+      "stars": "2,840",
+      "forks": "529",
       "addStars": "512",
       "contributors": [
         {
@@ -419,8 +419,8 @@
       "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "891",
-      "forks": "175",
+      "stars": "910",
+      "forks": "177",
       "addStars": "42",
       "contributors": [
         {
@@ -456,8 +456,8 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "131,069",
-      "forks": "14,783",
+      "stars": "131,344",
+      "forks": "14,802",
       "addStars": "656",
       "contributors": [
         {
