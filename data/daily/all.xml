@@ -3,7 +3,7 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Thu, 31 Dec 2026 15:05:42 GMT</pubDate>
+    <pubDate>Thu, 31 Dec 2026 20:18:15 GMT</pubDate>
     <item>
       <title>0x0funky/agent-sprite-forge</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/0x0funky/agent-sprite-forge</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>15,616</stars>
-      <forks>1,266</forks>
+      <stars>15,838</stars>
+      <forks>1,285</forks>
       <addStars>1,251</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/mattpocock/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>363,248</stars>
-      <forks>30,714</forks>
+      <stars>363,478</stars>
+      <forks>30,735</forks>
       <addStars>1,482</addStars>
       <contributors>
         <contributor>
@@ -77,8 +77,8 @@
       <guid>https://github.com/KeygraphHQ/shannon</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>55,819</stars>
-      <forks>6,589</forks>
+      <stars>55,926</stars>
+      <forks>6,604</forks>
       <addStars>178</addStars>
       <contributors>
         <contributor>
@@ -115,8 +115,8 @@
       <guid>https://github.com/opendatalab/MinerU</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>90,314</stars>
-      <forks>7,255</forks>
+      <stars>90,457</stars>
+      <forks>7,267</forks>
       <addStars>971</addStars>
       <contributors>
         <contributor>
@@ -148,8 +148,8 @@
       <guid>https://github.com/soxoj/maigret</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>42,692</stars>
-      <forks>3,563</forks>
+      <stars>42,833</stars>
+      <forks>3,571</forks>
       <addStars>134</addStars>
       <contributors>
         <contributor>
@@ -176,8 +176,8 @@
       <guid>https://github.com/firecrawl/firecrawl</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>227,024</stars>
-      <forks>11,835</forks>
+      <stars>227,239</stars>
+      <forks>11,846</forks>
       <addStars>1,192</addStars>
       <contributors>
         <contributor>
@@ -209,8 +209,8 @@
       <guid>https://github.com/shinyobjectz/raea</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>9,131</stars>
-      <forks>665</forks>
+      <stars>9,385</stars>
+      <forks>681</forks>
       <addStars>430</addStars>
       <contributors>
         <contributor>
@@ -247,8 +247,8 @@
       <guid>https://github.com/hatchet-dev/hatchet</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>8,647</stars>
-      <forks>591</forks>
+      <stars>8,706</stars>
+      <forks>594</forks>
       <addStars>22</addStars>
       <contributors>
         <contributor>
@@ -280,9 +280,9 @@
       <guid>https://github.com/bytedance/deer-flow</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>88,083</stars>
-      <forks>12,628</forks>
-      <addStars>329</addStars>
+      <stars>88,195</stars>
+      <forks>12,639</forks>
+      <addStars>403</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/219644?s=40&amp;v=4</avatar>
@@ -318,8 +318,8 @@
       <guid>https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>7,195</stars>
-      <forks>515</forks>
+      <stars>7,588</stars>
+      <forks>542</forks>
       <addStars>1,777</addStars>
       <contributors>
         <contributor>
@@ -356,8 +356,8 @@
       <guid>https://github.com/OpenBMB/MiniCPM-o</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>27,916</stars>
-      <forks>2,192</forks>
+      <stars>27,988</stars>
+      <forks>2,202</forks>
       <addStars>208</addStars>
       <contributors>
         <contributor>
