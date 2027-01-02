@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 00:25:29 GMT",
+  "pubDate": "Sat, 02 Jan 2027 07:38:00 GMT",
   "items": [
     {
       "title": "physicsdolphin/nv-uefi-unlocker",
@@ -10,8 +10,8 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,564",
-      "forks": "649",
+      "stars": "10,056",
+      "forks": "667",
       "addStars": "1,564",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "364,811",
-      "forks": "30,852",
+      "stars": "365,253",
+      "forks": "30,877",
       "addStars": "1,051",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "228,330",
-      "forks": "11,923",
+      "stars": "228,646",
+      "forks": "11,935",
       "addStars": "909",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,903",
-      "forks": "625",
+      "stars": "7,107",
+      "forks": "643",
       "addStars": "124",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "42,469",
-      "forks": "2,812",
+      "stars": "42,585",
+      "forks": "2,816",
       "addStars": "45",
       "contributors": [
         {
@@ -170,8 +170,8 @@
       "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "28,368",
-      "forks": "2,228",
+      "stars": "28,446",
+      "forks": "2,235",
       "addStars": "362",
       "contributors": [
         {
@@ -207,8 +207,8 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "56,459",
-      "forks": "6,652",
+      "stars": "56,584",
+      "forks": "6,661",
       "addStars": "444",
       "contributors": [
         {
@@ -244,8 +244,8 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,750",
-      "forks": "3,629",
+      "stars": "43,961",
+      "forks": "3,640",
       "addStars": "684",
       "contributors": [
         {
@@ -271,8 +271,8 @@
       "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,628",
-      "forks": "978",
+      "stars": "12,745",
+      "forks": "984",
       "addStars": "144",
       "contributors": [
         {
@@ -308,8 +308,8 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "73,608",
-      "forks": "3,563",
+      "stars": "73,717",
+      "forks": "3,566",
       "addStars": "161",
       "contributors": [
         {
@@ -345,8 +345,8 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "86,595",
-      "forks": "8,130",
+      "stars": "86,709",
+      "forks": "8,141",
       "addStars": "200",
       "contributors": [
         {
@@ -377,8 +377,8 @@
       "description": "Build voice agents with open-source models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "14,750",
-      "forks": "1,812",
+      "stars": "14,897",
+      "forks": "1,821",
       "addStars": "195",
       "contributors": [
         {
@@ -414,8 +414,8 @@
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "9,131",
-      "forks": "620",
+      "stars": "9,234",
+      "forks": "626",
       "addStars": "309",
       "contributors": [
         {
@@ -446,8 +446,8 @@
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "5,864",
-      "forks": "518",
+      "stars": "6,066",
+      "forks": "531",
       "addStars": "177",
       "contributors": [
         {
@@ -483,8 +483,8 @@
       "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "56,681",
-      "forks": "2,958",
+      "stars": "56,957",
+      "forks": "2,970",
       "addStars": "397",
       "contributors": [
         {
